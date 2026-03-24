@@ -11,9 +11,9 @@ Analyze chargeback trends and identify high risk merchants.
 - Chargeback rate by merchant
 - Monthly trend analysis
 - Risk ranking using window functions
-- Chargeback reason distribution
+- Running total of chargebacks
 
 # Insights
 - Identified merchants with highest risk
 - Observed increasing chargeback trend over time
-- Fraud is a major contributor to chargebacks
+- total chargebacks upto each point of time
